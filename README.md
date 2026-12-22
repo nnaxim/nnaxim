@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="720" alt="Maxim · Vue, TypeScript &amp; Go" src="https://capsule-render.vercel.app/api?type=rect&amp;height=180&amp;color=0:0D1117,62:0D1117,100:164E3B&amp;text=Hi there&amp;fontSize=66&amp;fontColor=F0F6FC&amp;fontAlignY=43&amp;/>
+  <img width="720" alt="Maxim · Vue, TypeScript &amp; Go" src="https://capsule-render.vercel.app/api?type=rect&amp;height=180&amp;color=0:0D1117,62:0D1117,100:164E3B&amp;text=Hi there&amp;fontSize=66&amp;fontColor=F0F6FC&amp;fontAlignY=43&amp;descSize=17&amp;descAlignY=73" />
 </div>
 
 <br />
