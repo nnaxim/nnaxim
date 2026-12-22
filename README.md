@@ -5,12 +5,6 @@
 <br />
 
 <div align="center">
-  <img height="44" src="https://skillicons.dev/icons?i=js,ts,vue,go&amp;theme=dark" alt="JavaScript, TypeScript, Vue, Go" />
-</div>
-
-<h2 align="center">GitHub activity</h2>
-
-<div align="center">
   <img width="720" alt="Contribution activity over time" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nnaxim&amp;theme=github_dark" />
 </div>
 
